@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/React.E-commerce/static/css/main.03156965.css",
+    "main.js": "/React.E-commerce/static/js/main.bc36bf9e.js",
+    "static/js/453.25270875.chunk.js": "/React.E-commerce/static/js/453.25270875.chunk.js",
+    "static/media/fa-solid-900.woff2": "/React.E-commerce/static/media/fa-solid-900.0ae4e6254fc19607c79e.woff2",
+    "static/media/fa-brands-400.woff2": "/React.E-commerce/static/media/fa-brands-400.e7461d69dbbff1310a5c.woff2",
+    "static/media/About-Us.jpg": "/React.E-commerce/static/media/About-Us.b4ec12d719b4c2d38f63.jpg",
+    "static/media/fa-regular-400.woff2": "/React.E-commerce/static/media/fa-regular-400.1f38a564cd9eae27ebc3.woff2",
+    "static/media/fa-v4compatibility.woff2": "/React.E-commerce/static/media/fa-v4compatibility.661bd6b7245d5205d3e1.woff2",
+    "index.html": "/React.E-commerce/index.html",
+    "main.03156965.css.map": "/React.E-commerce/static/css/main.03156965.css.map",
+    "main.bc36bf9e.js.map": "/React.E-commerce/static/js/main.bc36bf9e.js.map",
+    "453.25270875.chunk.js.map": "/React.E-commerce/static/js/453.25270875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03156965.css",
+    "static/js/main.bc36bf9e.js"
+  ]
+}
